@@ -1,0 +1,12 @@
+{
+  "name": "flaky-agent-demo-mocha",
+  "version": "1.0.0",
+  "description": "FLAKY-AGENT demo: Mocha port conflict and env flakiness",
+  "type": "commonjs",
+  "scripts": {
+    "test": "mkdir -p reports && node scripts/run-and-report.js"
+  },
+  "devDependencies": {
+    "mocha": "^10.7.3"
+  }
+}
